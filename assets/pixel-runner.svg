@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" height="auto" fill="none">
-  <rect width="1200" height="28" fill="#0A1224"/>
-  <line x1="0" y1="14" x2="1200" y2="14" stroke="#16284C" stroke-width="1"/>
-  <rect x="0" y="10" width="10" height="8" fill="#2457D6">
+  <rect width="1200" height="28" fill="#16294A"/>
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="#243E6B" stroke-width="1"/>
+  <rect x="0" y="10" width="10" height="8" fill="#6EA8FE">
     <animate attributeName="x" values="0;1190;0" dur="12s" repeatCount="indefinite"/>
   </rect>
-  <rect x="0" y="12" width="5" height="4" fill="#8BB4E8">
+  <rect x="0" y="12" width="5" height="4" fill="#FFFFFF">
     <animate attributeName="x" values="1195;0;1195" dur="12s" repeatCount="indefinite"/>
   </rect>
 </svg>

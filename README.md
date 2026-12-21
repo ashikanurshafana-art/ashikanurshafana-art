@@ -12,21 +12,13 @@
   <img src="./assets/pixel-runner.svg" width="100%" alt="Animated divider" />
 </p>
 
-## `01` — INTRODUCTION
-
-> Information Systems student interested in web development, backend engineering, and database systems.
-
-I approach code as a craft and a space for curiosity—building small systems, breaking assumptions, and learning how clean interfaces connect with structured data.
-
----
-
-## `02` — SELECTED INTERESTS
-
 <p align="left">
-  <img src="./assets/interests-editorial.svg" width="100%" alt="01 Web Development, 02 Backend Engineering, 03 Database Design" />
+  <img src="./assets/intro-editorial.svg" width="100%" alt="01 — Introduction" />
 </p>
 
----
+<p align="left">
+  <img src="./assets/interests-editorial.svg" width="100%" alt="02 — Selected Interests" />
+</p>
 
 ## `03` — TECH STACK
 
@@ -41,16 +33,18 @@ I approach code as a craft and a space for curiosity—building small systems, b
 ## `04` — GITHUB ACTIVITY
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=0A1224&title_color=8BB4E8&text_color=EAF1FF&icon_color=2457D6" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=0A1224&title_color=8BB4E8&text_color=EAF1FF" height="150" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=16294A&title_color=A9C7F5&text_color=FFFFFF&icon_color=6EA8FE" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=16294A&title_color=A9C7F5&text_color=FFFFFF" height="150" alt="Most Used Languages" />
 </p>
 
 ---
 
 <p align="left">
-  <strong>END OF PAGE. NOT END OF EXPLORATION.</strong><br />
-  <sub>
-    <a href="https://www.instagram.com/aiiwaay"><code>INSTAGRAM</code></a> &nbsp;·&nbsp;
-    <a href="mailto:ashikanurshafana@gmail.com"><code>EMAIL</code></a>
-  </sub>
+  <strong>END OF PAGE. NOT END OF EXPLORATION.</strong>
+</p>
+
+<p align="left">
+  <a href="https://www.instagram.com/aiiwaay"><img src="./assets/btn-instagram.svg" alt="Instagram @aiiwaay" /></a>
+  &nbsp;
+  <a href="mailto:ashikanurshafana@gmail.com"><img src="./assets/btn-email.svg" alt="Email ashikanurshafana@gmail.com" /></a>
 </p>
