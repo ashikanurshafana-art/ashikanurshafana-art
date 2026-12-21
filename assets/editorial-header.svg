@@ -1,33 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="auto" fill="none">
-  <rect width="1200" height="320" fill="#080B12"/>
-  
-  <!-- Subtle architectural grid lines -->
-  <line x1="0" y1="48" x2="1200" y2="48" stroke="#14243B" stroke-width="1"/>
-  <line x1="0" y1="272" x2="1200" y2="272" stroke="#14243B" stroke-width="1"/>
-  <line x1="820" y1="0" x2="820" y2="320" stroke="#14243B" stroke-width="1"/>
-  <line x1="48" y1="0" x2="48" y2="320" stroke="#14243B" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="auto" fill="none">
+  <rect width="1200" height="440" fill="#060911"/>
 
-  <!-- Top technical metadata bar -->
-  <text x="64" y="30" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">ARCHIVE // ASHIKANURSHAFANA-ART</text>
-  <text x="836" y="30" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">EDITION 01 — DIGITAL SPACE</text>
+  <!-- Architectural hairline grid -->
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#132038" stroke-width="1"/>
+  <line x1="0" y1="388" x2="1200" y2="388" stroke="#132038" stroke-width="1"/>
+  <line x1="56" y1="0" x2="56" y2="440" stroke="#132038" stroke-width="1"/>
+  <line x1="780" y1="0" x2="780" y2="440" stroke="#132038" stroke-width="1"/>
 
-  <!-- Asymmetric oversized editorial title -->
-  <text x="64" y="138" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">BEYOND</text>
-  <text x="64" y="206" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="300" letter-spacing="-1.5">THE BLUE</text>
+  <!-- Subtle animated orbital geometry (right panel) -->
+  <g opacity="0.55">
+    <circle cx="990" cy="220" r="118" stroke="#1B3258" stroke-width="1" stroke-dasharray="3 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 990 220" to="360 990 220" dur="60s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="220" r="82" stroke="#244F87" stroke-width="1" stroke-dasharray="18 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 990 220" to="0 990 220" dur="42s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="220" r="44" stroke="#4C83C3" stroke-width="0.75" opacity="0.6"/>
+    <line x1="990" y1="88" x2="990" y2="352" stroke="#132038" stroke-width="1"/>
+    <line x1="858" y1="220" x2="1122" y2="220" stroke="#132038" stroke-width="1"/>
+    <circle cx="990" cy="220" r="3" fill="#8BB4E8">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
-  <!-- Accent vertical bar -->
-  <rect x="64" y="228" width="44" height="2" fill="#4C83C3"/>
-  <text x="120" y="233" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.5">A PERSONAL DIGITAL SPACE</text>
+  <!-- Top metadata bar -->
+  <text x="76" y="33" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">ARCHIVE // ASHIKANURSHAFANA-ART</text>
+  <text x="800" y="33" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">EDITION 01 — DIGITAL SPACE</text>
 
-  <!-- Right column: technical index & role -->
-  <text x="836" y="96" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">SUBJECT</text>
-  <text x="836" y="120" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Ashika</text>
+  <!-- Oversized editorial title -->
+  <text x="76" y="148" fill="#DCE6F5" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="400" letter-spacing="-1">BEYOND</text>
+  <text x="76" y="214" fill="#8BB4E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="300" letter-spacing="2">THE BLUE</text>
 
-  <text x="836" y="164" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">DISCIPLINE</text>
-  <text x="836" y="188" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Information Systems</text>
-  <text x="836" y="210" fill="#4C83C3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Web &amp; Backend Engineering</text>
+  <!-- Animated accent hairline -->
+  <line x1="76" y1="242" x2="140" y2="242" stroke="#4C83C3" stroke-width="1.5">
+    <animate attributeName="x2" values="108;164;108" dur="6s" repeatCount="indefinite"/>
+  </line>
+  <text x="178" y="246" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">A PERSONAL DIGITAL SPACE</text>
 
-  <!-- Bottom technical bar -->
-  <text x="64" y="300" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">00 // INTRODUCTION</text>
-  <text x="836" y="300" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">STATUS: LEARNING &amp; BUILDING</text>
+  <!-- Statement -->
+  <text x="76" y="294" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    I am Ashika, an Information Systems student exploring how structured
+  </text>
+  <text x="76" y="318" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    systems, refined interfaces, and reliable backends meet on the web.
+  </text>
+  <text x="76" y="352" fill="#6B87B0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
+    A quiet archive of web development, server-side logic, and database design.
+  </text>
+
+  <!-- Right column metadata -->
+  <text x="800" y="96" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">SUBJECT</text>
+  <text x="800" y="118" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Ashika</text>
+
+  <text x="800" y="324" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">DISCIPLINE</text>
+  <text x="800" y="346" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Information Systems</text>
+  <text x="800" y="366" fill="#4C83C3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Web &amp; Backend Engineering</text>
+
+  <!-- Bottom status bar with live pulse -->
+  <text x="76" y="418" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">01 // STATEMENT</text>
+  <circle cx="806" cy="414" r="3" fill="#4C83C3">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="818" y="418" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">STATUS: LEARNING &amp; BUILDING</text>
 </svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="auto" fill="none">
+  <rect width="1200" height="360" fill="#060911"/>
+
+  <!-- Architectural hairline grid -->
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#132038" stroke-width="1"/>
+  <line x1="0" y1="359" x2="1200" y2="359" stroke="#132038" stroke-width="1"/>
+  <line x1="56" y1="0" x2="56" y2="360" stroke="#132038" stroke-width="1"/>
+  <line x1="540" y1="0" x2="540" y2="360" stroke="#132038" stroke-width="1"/>
+
+  <!-- Left Column: 02 / STACK INDEX -->
+  <text x="76" y="48" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">02 // STACK INDEX</text>
+  <text x="76" y="68" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">TOOLS &amp; LANGUAGES</text>
+
+  <!-- Row 1 -->
+  <line x1="76" y1="96" x2="500" y2="96" stroke="#132038" stroke-width="1"/>
+  <text x="76" y="124" fill="#6B87B0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">WEB &amp; INTERFACE</text>
+  <text x="76" y="148" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">HTML5  ·  CSS3  ·  JavaScript</text>
+
+  <!-- Row 2 -->
+  <line x1="76" y1="176" x2="500" y2="176" stroke="#132038" stroke-width="1"/>
+  <text x="76" y="204" fill="#6B87B0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">BACKEND &amp; LOGIC</text>
+  <text x="76" y="228" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">PHP  ·  Laravel  ·  Python</text>
+
+  <!-- Row 3 -->
+  <line x1="76" y1="256" x2="500" y2="256" stroke="#132038" stroke-width="1"/>
+  <text x="76" y="284" fill="#6B87B0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">DATA &amp; SYSTEMS</text>
+  <text x="76" y="308" fill="#DCE6F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">SQL  ·  Database Management</text>
+
+  <!-- Right Column: 03 / EXPLORATION -->
+  <text x="580" y="48" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">03 // EXPLORATION</text>
+  <text x="580" y="68" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">CURRENT FOCUS</text>
+
+  <!-- Focus 1 -->
+  <line x1="580" y1="96" x2="1140" y2="96" stroke="#132038" stroke-width="1"/>
+  <text x="580" y="124" fill="#DCE6F5" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400">Web Architecture &amp; Laravel</text>
+  <text x="580" y="148" fill="#8BA4C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Building structured web applications with PHP and Laravel—routing, MVC, and clean data flow.
+  </text>
+
+  <!-- Focus 2 -->
+  <line x1="580" y1="176" x2="1140" y2="176" stroke="#132038" stroke-width="1"/>
+  <text x="580" y="204" fill="#DCE6F5" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400">Database Design &amp; SQL</text>
+  <text x="580" y="228" fill="#8BA4C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Modeling relational schemas, writing clear queries, and keeping information systems reliable.
+  </text>
+
+  <!-- Focus 3 -->
+  <line x1="580" y1="256" x2="1140" y2="256" stroke="#132038" stroke-width="1"/>
+  <text x="580" y="284" fill="#DCE6F5" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400">Python &amp; JavaScript</text>
+  <text x="580" y="308" fill="#8BA4C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Strengthening programming fundamentals, scripting, and interactive client-side behavior.
+  </text>
+</svg>
