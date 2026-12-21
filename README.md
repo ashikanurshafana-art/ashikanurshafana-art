@@ -45,7 +45,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/ascii-cat.svg" alt="Animated ASCII Cat Terminal" />
+  <img src="./assets/kaomoji-cat.svg" alt="Animated Kaomoji Cat Terminal" />
 </p>
 
 <p align="left">
