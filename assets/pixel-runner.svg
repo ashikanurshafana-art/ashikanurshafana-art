@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" height="auto" fill="none">
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="#E2E5EA" stroke-width="1"/>
+  <rect x="0" y="10" width="8" height="8" fill="#2457D6">
+    <animate attributeName="x" values="0;1192;0" dur="14s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="12" width="4" height="4" fill="#10234A">
+    <animate attributeName="x" values="1196;0;1196" dur="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>

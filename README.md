@@ -1,26 +1,45 @@
-<div align="left">
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <sub><code>DIGITAL PLAYGROUND / ISSUE 001</code></sub>
+      <h1>ASHIKA.</h1>
+      <p><strong>I BUILD THINGS, BREAK THINGS, AND LEARN.</strong></p>
+      <p>Information Systems student — exploring the web, backend systems, and data.</p>
+      <br />
+      <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&duration=3000&pause=900&color=2457D6&vCenter=true&width=420&lines=Information+Systems+Student;Web+%26+Backend+Learner;Database+Systems+Explorer" alt="Typing animation" />
+    </td>
+    <td width="38%" align="right" valign="middle">
+      <img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="280" alt="Pixel art studio scene" />
+    </td>
+  </tr>
+</table>
 
-<sub><code>JOURNAL // 01</code> &nbsp;·&nbsp; <code>BLUEPRINT</code></sub>
+<p>
+  <img src="./assets/pixel-runner.svg" width="100%" alt="Animated Swiss divider" />
+</p>
 
-# ASHIKA NUR SHAFANA
+## `01` — INTRODUCTION
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=16&duration=3200&pause=1000&color=2457D6&vCenter=true&width=480&lines=Information+Systems+Student;Web+Developer;Backend+Learner" alt="Information Systems Student / Web Developer / Backend Learner" />
+> Information Systems student interested in web development, backend engineering, and database systems.
 
-> *Learning, Building, and Exploring the Digital World.*
-
-<img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="420" alt="Blue pixel studio accent" />
-
-</div>
+I approach code as a craft and a playground—building small systems, breaking assumptions, and learning how clean interfaces connect with structured data.
 
 ---
 
-### `01` — INTRODUCTION
+## `02` — SELECTED INTERESTS
 
-I'm **Ashika Nur Shafana**, an Information Systems student documenting my journey in software and web development. I enjoy learning how things work under the hood—from structuring clean interfaces to designing reliable backends and databases. This profile is a simple developer journal of what I'm studying, building, and exploring.
+**`01` — WEB DEVELOPMENT**  
+<sub>Structuring responsive, accessible interfaces with semantic HTML, CSS, and JavaScript.</sub>
+
+**`02` — BACKEND ENGINEERING**  
+<sub>Designing server-side logic, routing, and maintainable MVC architectures with PHP and Laravel.</sub>
+
+**`03` — DATABASE DESIGN**  
+<sub>Modeling relational schemas, writing clear SQL queries, and managing data integrity with MySQL.</sub>
 
 ---
 
-### `02` — TECH STACK
+## `03` — TECH STACK
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,mysql,git,github&theme=light" alt="HTML, CSS, JavaScript, PHP, Laravel, Python, SQL, MySQL, Git, GitHub" />
@@ -30,28 +49,23 @@ I'm **Ashika Nur Shafana**, an Information Systems student documenting my journe
 
 ---
 
-### `03` — CURRENT FOCUS
-
-- **Web Development** — Building responsive, structured pages and interactive client-side features.
-- **Backend Development** — Learning server-side architecture, routing, and MVC patterns with PHP and Laravel.
-- **Database Management** — Designing relational schemas and writing clear SQL queries with MySQL.
-
----
-
-### `04` — GITHUB ACTIVITY
+## `04` — GITHUB ACTIVITY
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=EAF1FF&title_color=101B35&text_color=101B35&icon_color=2457D6" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=EAF1FF&title_color=101B35&text_color=101B35" height="155" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=F2F3F5&title_color=10234A&text_color=17191F&icon_color=2457D6" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=F2F3F5&title_color=10234A&text_color=17191F" height="150" alt="Most Used Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashikanurshafana-art&bg_color=FFFFFF&color=2457D6&line=2457D6&point=10234A&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
 </p>
 
 ---
 
-### `05` — CLOSING
-
-**THANK YOU FOR VISITING MY DIGITAL SPACE.**
-
 <p align="left">
-  <a href="https://www.instagram.com/aiiwaay"><code>INSTAGRAM</code></a> &nbsp;·&nbsp;
-  <a href="mailto:ashikanurshafana@gmail.com"><code>EMAIL</code></a>
+  <strong>END OF PAGE. NOT END OF EXPLORATION.</strong><br />
+  <sub>
+    <a href="https://www.instagram.com/aiiwaay"><code>INSTAGRAM</code></a> &nbsp;·&nbsp;
+    <a href="mailto:ashikanurshafana@gmail.com"><code>EMAIL</code></a>
+  </sub>
 </p>
