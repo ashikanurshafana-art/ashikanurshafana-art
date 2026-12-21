@@ -4,9 +4,18 @@
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=3000&pause=900&color=2457D6&vCenter=true&width=440&lines=Information+Systems+Student;Web+%26+Backend+Learner;Database+Systems+Explorer" alt="Typing animation" />
-  <br />
-  <img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="360" alt="Pixel art studio scene" />
 </p>
+
+<table>
+  <tr>
+    <td width="44%" valign="middle">
+      <img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="100%" alt="Pixel art studio scene" />
+    </td>
+    <td width="56%" valign="middle">
+      <img src="./assets/studio-note.svg" width="100%" alt="Studio Note" />
+    </td>
+  </tr>
+</table>
 
 <p>
   <img src="./assets/pixel-runner.svg" width="100%" alt="Animated divider" />
