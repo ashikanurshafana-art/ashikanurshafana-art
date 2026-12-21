@@ -23,7 +23,7 @@
 ## `03` — TECH STACK
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,mysql,git,github&theme=dark" alt="HTML, CSS, JavaScript, PHP, Laravel, Python, SQL, MySQL, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,mysql,git,github&theme=light" alt="HTML, CSS, JavaScript, PHP, Laravel, Python, SQL, MySQL, Git, GitHub" />
 </p>
 
 <sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code> · <code>PHP</code> · <code>Laravel</code> · <code>Python</code> · <code>SQL</code> · <code>MySQL</code> · <code>Git</code> · <code>GitHub</code></sub>
@@ -33,8 +33,8 @@
 ## `04` — GITHUB ACTIVITY
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=16294A&title_color=A9C7F5&text_color=FFFFFF&icon_color=6EA8FE" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=16294A&title_color=A9C7F5&text_color=FFFFFF" height="150" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=EBF2FF&title_color=16294A&text_color=16294A&icon_color=2457D6" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikanurshafana-art&layout=compact&hide_border=true&bg_color=EBF2FF&title_color=16294A&text_color=16294A" height="150" alt="Most Used Languages" />
 </p>
 
 ---
