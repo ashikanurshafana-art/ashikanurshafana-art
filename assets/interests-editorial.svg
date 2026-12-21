@@ -1,37 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="auto" fill="none">
-  <rect width="1200" height="220" fill="#F2F3F5"/>
-  <line x1="0" y1="1" x2="1200" y2="1" stroke="#E5E7EB" stroke-width="1"/>
-  <line x1="0" y1="219" x2="1200" y2="219" stroke="#E5E7EB" stroke-width="1"/>
-  <line x1="400" y1="0" x2="400" y2="220" stroke="#E5E7EB" stroke-width="1"/>
-  <line x1="800" y1="0" x2="800" y2="220" stroke="#E5E7EB" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="100%" height="auto" fill="none">
+  <rect width="1200" height="230" fill="#0A1224"/>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#16284C" stroke-width="1"/>
+  <line x1="0" y1="229" x2="1200" y2="229" stroke="#16284C" stroke-width="1"/>
+  <line x1="400" y1="0" x2="400" y2="230" stroke="#16284C" stroke-width="1"/>
+  <line x1="800" y1="0" x2="800" y2="230" stroke="#16284C" stroke-width="1"/>
 
   <!-- Column 01 -->
-  <text x="32" y="46" fill="#2457D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">01 — WEB DEVELOPMENT</text>
-  <circle cx="364" cy="42" r="3" fill="#2457D6">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+  <text x="32" y="46" fill="#8BB4E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">01 — WEB DEVELOPMENT</text>
+  <circle cx="364" cy="42" r="3.5" fill="#2457D6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="32" y="92" fill="#17191F" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Interfaces &amp; Structure</text>
-  <text x="32" y="128" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Structuring responsive, accessible</text>
-  <text x="32" y="150" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">interfaces with semantic HTML,</text>
-  <text x="32" y="172" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">CSS, and JavaScript.</text>
+  <line x1="32" y1="62" x2="120" y2="62" stroke="#2457D6" stroke-width="1.5">
+    <animate attributeName="x2" values="80;160;80" dur="5s" repeatCount="indefinite"/>
+  </line>
+  <text x="32" y="98" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Interfaces &amp; Structure</text>
+  <text x="32" y="134" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Structuring responsive, accessible</text>
+  <text x="32" y="156" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">interfaces with semantic HTML,</text>
+  <text x="32" y="178" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">CSS, and JavaScript.</text>
 
   <!-- Column 02 -->
-  <text x="432" y="46" fill="#2457D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">02 — BACKEND ENGINEERING</text>
-  <circle cx="764" cy="42" r="3" fill="#10234A">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/>
+  <text x="432" y="46" fill="#8BB4E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">02 — BACKEND ENGINEERING</text>
+  <circle cx="764" cy="42" r="3.5" fill="#2457D6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="432" y="92" fill="#17191F" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Logic &amp; Architecture</text>
-  <text x="432" y="128" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Designing server-side logic,</text>
-  <text x="432" y="150" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">routing, and maintainable MVC</text>
-  <text x="432" y="172" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">architectures with PHP &amp; Laravel.</text>
+  <line x1="432" y1="62" x2="520" y2="62" stroke="#2457D6" stroke-width="1.5">
+    <animate attributeName="x2" values="480;560;480" dur="5.5s" repeatCount="indefinite"/>
+  </line>
+  <text x="432" y="98" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Logic &amp; Architecture</text>
+  <text x="432" y="134" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Designing server-side logic,</text>
+  <text x="432" y="156" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">routing, and maintainable MVC</text>
+  <text x="432" y="178" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">architectures with PHP &amp; Laravel.</text>
 
   <!-- Column 03 -->
-  <text x="832" y="46" fill="#2457D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">03 — DATABASE DESIGN</text>
-  <circle cx="1164" cy="42" r="3" fill="#2457D6">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/>
+  <text x="832" y="46" fill="#8BB4E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">03 — DATABASE DESIGN</text>
+  <circle cx="1164" cy="42" r="3.5" fill="#2457D6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="832" y="92" fill="#17191F" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Schemas &amp; Integrity</text>
-  <text x="832" y="128" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Modeling relational schemas,</text>
-  <text x="832" y="150" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">writing clear SQL queries, and</text>
-  <text x="832" y="172" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">managing data with MySQL.</text>
+  <line x1="832" y1="62" x2="920" y2="62" stroke="#2457D6" stroke-width="1.5">
+    <animate attributeName="x2" values="880;960;880" dur="6s" repeatCount="indefinite"/>
+  </line>
+  <text x="832" y="98" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400">Schemas &amp; Integrity</text>
+  <text x="832" y="134" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Modeling relational schemas,</text>
+  <text x="832" y="156" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">writing clear SQL queries, and</text>
+  <text x="832" y="178" fill="#B8C9E3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">managing data with MySQL.</text>
 </svg>

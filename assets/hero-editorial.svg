@@ -1,29 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="auto" fill="none">
-  <rect width="1200" height="280" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="auto" fill="none">
+  <rect width="1200" height="320" fill="#0A1224"/>
 
-  <!-- Swiss editorial top rule & metadata -->
-  <line x1="0" y1="40" x2="1200" y2="40" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="0" y="25" fill="#2457D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2.5">DIGITAL PLAYGROUND / ISSUE 001</text>
-  <text x="930" y="25" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">ASHIKANURSHAFANA-ART</text>
+  <!-- Architectural grid lines -->
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#16284C" stroke-width="1"/>
+  <line x1="0" y1="272" x2="1200" y2="272" stroke="#16284C" stroke-width="1"/>
+  <line x1="56" y1="0" x2="56" y2="320" stroke="#16284C" stroke-width="1"/>
+  <line x1="820" y1="0" x2="820" y2="320" stroke="#16284C" stroke-width="1"/>
+
+  <!-- Animated scanning hairline -->
+  <line x1="56" y1="48" x2="820" y2="48" stroke="#2457D6" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="y1" values="48;272;48" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="48;272;48" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.75;0.15" dur="10s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Top metadata bar -->
+  <text x="76" y="30" fill="#8BB4E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2.5">ASHIKA NUR SHAFANA // ARCHIVE</text>
+  <text x="840" y="30" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">INFORMATION SYSTEMS</text>
 
   <!-- Oversized editorial typography -->
-  <text x="0" y="156" fill="#17191F" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="400" letter-spacing="-3">ASHIKA</text>
-  <text x="368" y="156" fill="#2457D6" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="400">.</text>
+  <text x="76" y="162" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="400" letter-spacing="-2">ASHIKA</text>
+  <text x="434" y="162" fill="#2457D6" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="400">.</text>
 
   <!-- Main statement -->
-  <text x="2" y="204" fill="#10234A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">I BUILD THINGS, BREAK THINGS, AND LEARN.</text>
-  <text x="2" y="234" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Information Systems student — exploring the web, backend systems, and data.</text>
+  <text x="78" y="210" fill="#EAF1FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="1.2">I BUILD THINGS, BREAK THINGS, AND LEARN.</text>
+  <text x="78" y="238" fill="#8BB4E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Information Systems student — exploring the web, backend systems, and data.</text>
 
-  <!-- Subtle animated Swiss coordinate accent (right) -->
-  <g transform="translate(1060, 120)">
-    <circle cx="60" cy="60" r="46" stroke="#E5E7EB" stroke-width="1"/>
-    <circle cx="60" cy="60" r="32" stroke="#2457D6" stroke-width="1" stroke-dasharray="4 6">
-      <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="36s" repeatCount="indefinite"/>
+  <!-- Animated multi-ring orbital reticle (right panel) -->
+  <g transform="translate(930, 80)">
+    <circle cx="80" cy="80" r="68" stroke="#1B3566" stroke-width="1" stroke-dasharray="3 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 80 80" to="360 80 80" dur="40s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="60" cy="60" r="3.5" fill="#2457D6">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+    <circle cx="80" cy="80" r="48" stroke="#2457D6" stroke-width="1.2" stroke-dasharray="16 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 80 80" to="0 80 80" dur="24s" repeatCount="indefinite"/>
     </circle>
-    <line x1="60" y1="6" x2="60" y2="114" stroke="#E5E7EB" stroke-width="1"/>
-    <line x1="6" y1="60" x2="114" y2="60" stroke="#E5E7EB" stroke-width="1"/>
+    <circle cx="80" cy="80" r="24" stroke="#8BB4E8" stroke-width="0.8" opacity="0.6">
+      <animate attributeName="r" values="20;28;20" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="80" y1="4" x2="80" y2="156" stroke="#16284C" stroke-width="1"/>
+    <line x1="4" y1="80" x2="156" y2="80" stroke="#16284C" stroke-width="1"/>
+    <circle cx="80" cy="80" r="4" fill="#2457D6">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
   </g>
+
+  <!-- Bottom status bar -->
+  <circle cx="82" cy="296" r="3" fill="#2457D6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="94" y="300" fill="#8BB4E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">ACTIVE // LEARNING &amp; BUILDING</text>
+  <text x="840" y="300" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">WEB · BACKEND · DATA</text>
 </svg>
