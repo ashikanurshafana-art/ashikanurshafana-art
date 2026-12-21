@@ -48,9 +48,7 @@
 
 ---
 
-<p align="center">
-  <sub><code>⡞⠳⣄⣀⣠⠞⢷ ֹ۪</code></sub>
-</p>
+<h2 align="center">⡞⠳⣄⣀⣠⠞⢷ ֹ۪</h2>
 
 <p align="left">
   <strong>END OF PAGE. NOT END OF EXPLORATION.</strong>
