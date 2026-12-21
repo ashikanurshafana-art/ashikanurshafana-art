@@ -25,11 +25,7 @@
   <img src="./assets/intro-editorial.svg" width="100%" alt="01 — Introduction" />
 </p>
 
-<p align="left">
-  <img src="./assets/interests-editorial.svg" width="100%" alt="02 — Selected Interests" />
-</p>
-
-## `03` — TECH STACK
+## `02` — TECH STACK
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,mysql,git,github&theme=light" alt="HTML, CSS, JavaScript, PHP, Laravel, Python, SQL, MySQL, Git, GitHub" />
@@ -39,7 +35,7 @@
 
 ---
 
-## `04` — GITHUB ACTIVITY
+## `03` — GITHUB ACTIVITY
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=ashikanurshafana-art&show_icons=true&hide_border=true&bg_color=EBF2FF&title_color=16294A&text_color=16294A&icon_color=2457D6" height="150" alt="GitHub Stats" />
@@ -48,7 +44,9 @@
 
 ---
 
-<h2 align="center">⡞⠳⣄⣀⣠⠞⢷ ֹ۪</h2>
+<p align="center">
+  <img src="./assets/ascii-cat.svg" alt="Animated ASCII Cat Terminal" />
+</p>
 
 <p align="left">
   <strong>END OF PAGE. NOT END OF EXPLORATION.</strong>
