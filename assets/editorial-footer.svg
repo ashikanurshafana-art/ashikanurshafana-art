@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" height="auto" fill="none">
+  <rect width="1200" height="120" fill="#080B12"/>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#14243B" stroke-width="1"/>
+  <line x1="48" y1="0" x2="48" y2="120" stroke="#14243B" stroke-width="1"/>
+  <line x1="820" y1="0" x2="820" y2="120" stroke="#14243B" stroke-width="1"/>
+
+  <text x="64" y="54" fill="#DCE6F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3">ASHIKA // BEYOND THE BLUE</text>
+  <text x="64" y="80" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">INFORMATION SYSTEMS — WEB, SYSTEMS &amp; DATA</text>
+
+  <text x="836" y="54" fill="#244F87" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">EOF // ARCHIVE</text>
+  <text x="836" y="80" fill="#4C83C3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">github.com/ashikanurshafana-art</text>
+</svg>
