@@ -1,18 +1,12 @@
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <sub><code>DIGITAL PLAYGROUND / ISSUE 001</code></sub>
-      <h1>ASHIKA.</h1>
-      <p><strong>I BUILD THINGS, BREAK THINGS, AND LEARN.</strong></p>
-      <p>Information Systems student — exploring the web, backend systems, and data.</p>
-      <br />
-      <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&duration=3000&pause=900&color=2457D6&vCenter=true&width=420&lines=Information+Systems+Student;Web+%26+Backend+Learner;Database+Systems+Explorer" alt="Typing animation" />
-    </td>
-    <td width="38%" align="right" valign="middle">
-      <img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="280" alt="Pixel art studio scene" />
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img src="./assets/hero-editorial.svg" width="100%" alt="ASHIKA. — DIGITAL PLAYGROUND / ISSUE 001" />
+</p>
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=3000&pause=900&color=2457D6&vCenter=true&width=440&lines=Information+Systems+Student;Web+%26+Backend+Learner;Database+Systems+Explorer" alt="Typing animation" />
+  <br />
+  <img src="https://i.pinimg.com/originals/ad/bd/0b/adbd0b97c09a09f31f3092855cac1214.gif" width="360" alt="Pixel art studio scene" />
+</p>
 
 <p>
   <img src="./assets/pixel-runner.svg" width="100%" alt="Animated Swiss divider" />
@@ -28,14 +22,9 @@ I approach code as a craft and a playground—building small systems, breaking a
 
 ## `02` — SELECTED INTERESTS
 
-**`01` — WEB DEVELOPMENT**  
-<sub>Structuring responsive, accessible interfaces with semantic HTML, CSS, and JavaScript.</sub>
-
-**`02` — BACKEND ENGINEERING**  
-<sub>Designing server-side logic, routing, and maintainable MVC architectures with PHP and Laravel.</sub>
-
-**`03` — DATABASE DESIGN**  
-<sub>Modeling relational schemas, writing clear SQL queries, and managing data integrity with MySQL.</sub>
+<p align="left">
+  <img src="./assets/interests-editorial.svg" width="100%" alt="01 Web Development, 02 Backend Engineering, 03 Database Design" />
+</p>
 
 ---
 
