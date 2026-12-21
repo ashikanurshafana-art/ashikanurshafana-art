@@ -48,6 +48,10 @@
 
 ---
 
+<p align="center">
+  <sub><code>⡞⠳⣄⣀⣠⠞⢷ ֹ۪</code></sub>
+</p>
+
 <p align="left">
   <strong>END OF PAGE. NOT END OF EXPLORATION.</strong>
 </p>
