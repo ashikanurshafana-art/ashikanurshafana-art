@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280" fill="none">
-  <rect width="460" height="280" rx="10" fill="#0D1526" stroke="#243E6B" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" width="460" height="240" fill="none">
+  <rect width="460" height="240" rx="10" fill="#0D1526" stroke="#243E6B" stroke-width="1.5"/>
   <!-- Window header -->
   <rect width="460" height="32" rx="10" fill="#13203B"/>
   <rect y="22" width="460" height="10" fill="#13203B"/>
@@ -8,27 +8,19 @@
   <circle cx="56" cy="16" r="5" fill="#27C93F"/>
   <text x="145" y="20" fill="#7DA7E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">ashika@github: ~/cat.sh</text>
 
-  <!-- Animated ASCII Cat -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#A9C7F5">
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.2s" repeatCount="indefinite"/>
-    <text x="155" y="88">    /\_/\           ___</text>
-    <text x="155" y="108">   = o_o =_______    \ \</text>
-    <text x="155" y="128">    __^      __(  \.__) )</text>
-    <text x="155" y="148">(@)&lt;_____&gt;__(_____)____/</text>
+  <!-- Animated Kaomoji Cat -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3s" repeatCount="indefinite"/>
+    <text x="230" y="124" text-anchor="middle" fill="#A9C7F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Segoe UI Symbol', sans-serif" font-size="34" font-weight="500">
+      /ᐠ - ˕ -マ Ⳋ
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="3s" repeatCount="indefinite"/>
+    </text>
   </g>
 
-  <!-- Subtle blinking eyes overlay -->
-  <rect x="196" y="96" width="8" height="10" fill="#0D1526">
-    <animate attributeName="opacity" values="0;0;0;1;0;0;0" dur="4s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="212" y="96" width="8" height="10" fill="#0D1526">
-    <animate attributeName="opacity" values="0;0;0;1;0;0;0" dur="4s" repeatCount="indefinite"/>
-  </rect>
-
   <!-- Terminal prompt -->
-  <text x="24" y="218" fill="#6EA8FE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ashika@archive:~$ <tspan fill="#EAF1FF">status --meow</tspan></text>
-  <text x="24" y="242" fill="#7DA7E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">&gt; purring... ready to build.</text>
-  <rect x="228" y="231" width="7" height="13" fill="#6EA8FE">
+  <text x="24" y="190" fill="#6EA8FE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ashika@archive:~$ <tspan fill="#EAF1FF">status --meow</tspan></text>
+  <text x="24" y="214" fill="#7DA7E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">&gt; purring... ready to build.</text>
+  <rect x="228" y="203" width="7" height="13" fill="#6EA8FE">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>
