@@ -10,6 +10,10 @@
     scroll-behavior: smooth;
   }
 
+  section[id] {
+    scroll-margin-top: 76px;
+  }
+
   html.dark {
     background-color: #0B1120;
     color: #F1F5F9;

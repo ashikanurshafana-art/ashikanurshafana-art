@@ -35,11 +35,15 @@ export const SkillsSection: React.FC = () => {
           transition={{ duration: 0.45 }}
           className="divide-y divide-[#E5ECF6] dark:divide-[#1E293B] border-t border-b border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF]/85 dark:bg-[#111827]/85"
         >
-          {GROUPS.map((group) => {
+          {GROUPS.map((group, idx) => {
             const items = SKILLS_DATA.filter((s) => s.category === group.category);
             return (
-              <div
+              <motion.div
                 key={group.category}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.35, delay: idx * 0.05, ease: [0.22, 1, 0.36, 1] }}
                 className="py-7 px-4 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start"
               >
                 {/* Left: Category Icon & Title */}
@@ -68,7 +72,7 @@ export const SkillsSection: React.FC = () => {
                     </span>
                   ))}
                 </div>
-              </div>
+              </motion.div>
             );
           })}
         </motion.div>

@@ -1,10 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FileSpreadsheet } from 'lucide-react';
 import { useLocale } from '../context/LocaleContext';
+import { ImageLightbox } from './ImageLightbox';
 
 export const ProjectsSection: React.FC = () => {
   const { lang } = useLocale();
+  const [lightboxSrc, setLightboxSrc] = useState<string | null>(null);
 
   const tools = ['Microsoft Excel', 'Data Entry', 'Financial Reporting', 'Pivot Table'];
 
@@ -33,18 +35,26 @@ export const ProjectsSection: React.FC = () => {
         >
           {/* Left: 2 Landscape Proof Photos for Laporan Bendahara */}
           <div className="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-[#E5ECF6] dark:border-[#1E293B] bg-[#F4F7FB] dark:bg-[#0B1120] p-3 flex flex-col gap-3 justify-center">
-            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827]">
+            <div
+              onClick={() => setLightboxSrc('/images/bendahara-1.jpg')}
+              className="group relative aspect-[16/10] rounded-xl overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] cursor-pointer"
+            >
               <img
                 src="/images/bendahara-1.jpg"
                 alt="Kartu Iuran & Catatan Kas Bendahara RT"
-                className="w-full h-full object-cover"
+                loading="lazy"
+                className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
             </div>
-            <div className="aspect-[16/10] rounded-xl overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827]">
+            <div
+              onClick={() => setLightboxSrc('/images/bendahara-2.png')}
+              className="group relative aspect-[16/10] rounded-xl overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] cursor-pointer"
+            >
               <img
                 src="/images/bendahara-2.png"
                 alt="Laporan Kas Excel Bendahara RT"
-                className="w-full h-full object-cover object-top"
+                loading="lazy"
+                className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
             </div>
           </div>
@@ -111,6 +121,11 @@ export const ProjectsSection: React.FC = () => {
           </div>
         </motion.div>
       </div>
+      <ImageLightbox
+        src={lightboxSrc}
+        alt="Laporan Bendahara RT"
+        onClose={() => setLightboxSrc(null)}
+      />
     </section>
   );
 };

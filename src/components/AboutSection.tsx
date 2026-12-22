@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLocale } from '../context/LocaleContext';
 import { EXPERIENCE_DATA } from '../data/portfolioData';
+import { ImageLightbox } from './ImageLightbox';
 
 const TOOL_LOGOS: { name: string; src: string }[] = [
   { name: 'Microsoft Excel', src: '/images/tools/excel.png' },
@@ -14,6 +15,7 @@ const TOOL_LOGOS: { name: string; src: string }[] = [
 
 export const AboutSection: React.FC = () => {
   const { lang } = useLocale();
+  const [lightboxSrc, setLightboxSrc] = useState<string | null>(null);
 
   return (
     <section
@@ -36,17 +38,17 @@ export const AboutSection: React.FC = () => {
         >
           {/* Left: Clean Editorial Portrait */}
           <div className="lg:col-span-4 space-y-4">
-            <motion.div
-              whileHover={{ y: -4 }}
-              transition={{ type: 'spring', stiffness: 300, damping: 24 }}
-              className="aspect-[4/5] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] overflow-hidden shadow-[0_12px_32px_rgba(16,32,58,0.06)]"
+            <div
+              onClick={() => setLightboxSrc('/images/portrait-about.jpg')}
+              className="group relative aspect-[4/5] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] overflow-hidden shadow-[0_12px_32px_rgba(16,32,58,0.06)] cursor-pointer"
             >
               <img
                 src="/images/portrait-about.jpg"
                 alt="Ashika Nur Shafana"
-                className="w-full h-full object-cover object-top"
+                loading="lazy"
+                className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
-            </motion.div>
+            </div>
 
             {/* Education Badge under Portrait */}
             <div className="rounded-xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] p-4 flex items-center gap-3.5">
@@ -98,9 +100,13 @@ export const AboutSection: React.FC = () => {
                 {lang === 'id' ? 'Pengalaman & Pelatihan' : 'Experience & Training'}
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                {EXPERIENCE_DATA.map((exp) => (
-                  <div
+                {EXPERIENCE_DATA.map((exp, idx) => (
+                  <motion.div
                     key={exp.id}
+                    initial={{ opacity: 0, y: 10 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.2 }}
+                    transition={{ duration: 0.35, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
                     className="border-l-2 border-[#3B82F6] pl-3.5 py-0.5 space-y-1"
                   >
                     <p className="font-mono text-[11px] text-[#3B82F6] font-medium">
@@ -110,7 +116,7 @@ export const AboutSection: React.FC = () => {
                       {exp.organization}
                     </p>
                     <p className="text-xs text-[#526480] dark:text-[#94A3B8]">{exp.role}</p>
-                  </div>
+                  </motion.div>
                 ))}
               </div>
             </div>
@@ -158,6 +164,11 @@ export const AboutSection: React.FC = () => {
           </div>
         </motion.div>
       </div>
+      <ImageLightbox
+        src={lightboxSrc}
+        alt="Ashika Nur Shafana"
+        onClose={() => setLightboxSrc(null)}
+      />
     </section>
   );
 };

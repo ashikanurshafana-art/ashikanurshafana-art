@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, ImageIcon } from 'lucide-react';
 import { EXPERIENCE_DATA } from '../data/portfolioData';
 import { useLocale } from '../context/LocaleContext';
+import { ImageLightbox } from './ImageLightbox';
 
 const SLIDE_PHOTOS: Record<string, string[]> = {
   'exp-01': [
@@ -39,6 +40,7 @@ const slideVariants = {
 export const ExperienceSection: React.FC = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [direction, setDirection] = useState(1);
+  const [lightboxSrc, setLightboxSrc] = useState<string | null>(null);
   const { lang } = useLocale();
 
   const current = EXPERIENCE_DATA[activeIndex];
@@ -131,7 +133,8 @@ export const ExperienceSection: React.FC = () => {
                       {photos.map((src, i) => (
                         <div
                           key={src}
-                          className={`relative rounded-lg overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] ${
+                          onClick={() => setLightboxSrc(src)}
+                          className={`group relative rounded-lg overflow-hidden border border-[#E5ECF6] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] cursor-pointer ${
                             photos.length === 2 || (photos.length === 3 && i === 2)
                               ? 'col-span-2 aspect-[16/10]'
                               : 'aspect-[4/3]'
@@ -140,7 +143,8 @@ export const ExperienceSection: React.FC = () => {
                           <img
                             src={src}
                             alt={`${current.organization} ${i + 1}`}
-                            className="w-full h-full object-cover"
+                            loading="lazy"
+                            className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                           />
                         </div>
                       ))}
@@ -229,6 +233,11 @@ export const ExperienceSection: React.FC = () => {
           </div>
         </div>
       </div>
+      <ImageLightbox
+        src={lightboxSrc}
+        alt={current.organization}
+        onClose={() => setLightboxSrc(null)}
+      />
     </section>
   );
 };

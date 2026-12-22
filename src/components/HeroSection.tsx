@@ -1,8 +1,13 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowDownRight } from 'lucide-react';
-import { TradingCard3D } from './TradingCard3D';
+import { MagneticLink } from './MagneticLink';
+import { ScrambleText } from './ScrambleText';
 import { useLocale } from '../context/LocaleContext';
+
+const TradingCard3D = lazy(() =>
+  import('./TradingCard3D').then((m) => ({ default: m.TradingCard3D }))
+);
 
 export const HeroSection: React.FC = () => {
   const { lang } = useLocale();
@@ -25,7 +30,7 @@ export const HeroSection: React.FC = () => {
             </span>
 
             <h1 className="font-display text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] text-[#10203A] dark:text-[#F1F5F9]">
-              Ashika Nur Shafana
+              <ScrambleText text="Ashika Nur Shafana" />
             </h1>
 
             <p className="text-base sm:text-lg text-[#526480] dark:text-[#94A3B8] max-w-xl leading-relaxed">
@@ -35,23 +40,19 @@ export const HeroSection: React.FC = () => {
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
-              <motion.a
+              <MagneticLink
                 href="#about"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 bg-[#3B82F6] hover:bg-[#2563EB] text-[#FFFFFF] text-sm font-medium px-5 py-2.5 rounded-lg transition-colors"
               >
                 <span>{lang === 'id' ? 'Lihat Profil' : 'View Profile'}</span>
                 <ArrowDownRight className="w-4 h-4" />
-              </motion.a>
-              <motion.a
+              </MagneticLink>
+              <MagneticLink
                 href="#connect"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 border border-[#DCE6F5] dark:border-[#1E293B] hover:border-[#3B82F6] bg-[#FFFFFF] dark:bg-[#111827] text-[#10203A] dark:text-[#F1F5F9] text-sm font-medium px-5 py-2.5 rounded-lg transition-colors"
               >
                 <span>{lang === 'id' ? 'Hubungi Saya' : 'Contact Me'}</span>
-              </motion.a>
+              </MagneticLink>
             </div>
           </motion.div>
 
@@ -61,7 +62,13 @@ export const HeroSection: React.FC = () => {
             transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-5 flex justify-center lg:justify-end"
           >
-            <TradingCard3D />
+            <Suspense
+              fallback={
+                <div className="w-full h-[520px] sm:h-[580px] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#F4F7FB]/60 dark:bg-[#111827]/60 animate-pulse" />
+              }
+            >
+              <TradingCard3D />
+            </Suspense>
           </motion.div>
         </div>
       </div>

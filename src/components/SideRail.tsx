@@ -22,15 +22,21 @@ export const SideRail: React.FC = () => {
   const [activeIdx, setActiveIdx] = useState(0);
 
   useEffect(() => {
+    let ticking = false;
     const onScroll = () => {
-      const scrollMid = window.scrollY + window.innerHeight * 0.4;
-      for (let i = SECTIONS.length - 1; i >= 0; i--) {
-        const el = document.getElementById(SECTIONS[i].id);
-        if (el && el.offsetTop <= scrollMid) {
-          setActiveIdx(i);
-          break;
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const scrollMid = window.scrollY + window.innerHeight * 0.4;
+        for (let i = SECTIONS.length - 1; i >= 0; i--) {
+          const el = document.getElementById(SECTIONS[i].id);
+          if (el && el.offsetTop <= scrollMid) {
+            setActiveIdx((prev) => (prev === i ? prev : i));
+            break;
+          }
         }
-      }
+        ticking = false;
+      });
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -39,22 +45,56 @@ export const SideRail: React.FC = () => {
 
   const current = SECTIONS[activeIdx];
 
+  const scrollToSection = (id: string) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <aside
       aria-label="Section progress rail"
-      className="fixed right-3 sm:right-6 top-1/2 -translate-y-1/2 z-40 hidden sm:flex flex-col items-center gap-4 select-none pointer-events-none"
+      className="fixed right-3 sm:right-6 top-1/2 -translate-y-1/2 z-40 hidden sm:flex flex-col items-center gap-4 select-none"
     >
-      {/* Vertical Blue & White Progress Track with moving 𑄝੭ */}
+      {/* Vertical Blue & White Progress Track with clickable section dots & moving 𑄝੭ */}
       <div className="relative w-[2px] h-36 bg-[#DCE6F5] dark:bg-[#1E293B] rounded-full">
         <motion.div
           style={{ scaleY: smoothProgress }}
           className="origin-top w-full h-full bg-[#3B82F6] rounded-full"
         />
 
+        {/* Clickable Section Dots */}
+        {SECTIONS.map((sec, idx) => {
+          const topPct = (idx / (SECTIONS.length - 1)) * 100;
+          const isActive = idx === activeIdx;
+          return (
+            <button
+              key={sec.id}
+              type="button"
+              onClick={() => scrollToSection(sec.id)}
+              title={sec.label}
+              aria-label={`Jump to ${sec.label}`}
+              style={{ top: `${topPct}%` }}
+              className={`absolute left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full cursor-pointer transition-transform hover:scale-125 flex items-center justify-center ${
+                isActive ? 'z-10' : 'z-0'
+              }`}
+            >
+              <span
+                className={`w-1.5 h-1.5 rounded-full transition-colors ${
+                  isActive
+                    ? 'bg-[#3B82F6]'
+                    : 'bg-[#CBD8EB] dark:bg-[#334155] hover:bg-[#3B82F6]'
+                }`}
+              />
+            </button>
+          );
+        })}
+
         {/* Moving 𑄝੭ indicator */}
         <motion.div
           style={{ y: markerY }}
-          className="absolute -left-3.5 top-0 w-7 h-5 rounded-full bg-[#FFFFFF] dark:bg-[#111827] border border-[#3B82F6] shadow-sm flex items-center justify-center"
+          className="pointer-events-none absolute -left-3.5 top-0 w-7 h-5 rounded-full bg-[#FFFFFF] dark:bg-[#111827] border border-[#3B82F6] shadow-sm flex items-center justify-center z-20"
         >
           <span className="text-[11px] leading-none text-[#3B82F6] font-semibold">
             𑄝੭
