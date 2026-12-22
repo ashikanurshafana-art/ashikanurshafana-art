@@ -1,0 +1,32 @@
+import { LocaleProvider } from './context/LocaleContext';
+import { Navbar } from './components/Navbar';
+import { SideRail } from './components/SideRail';
+import { HeroSection } from './components/HeroSection';
+import { AboutSection } from './components/AboutSection';
+import { ExperienceSection } from './components/ExperienceSection';
+import { CertificationSection } from './components/CertificationSection';
+import { SkillsSection } from './components/SkillsSection';
+import { ProjectsSection } from './components/ProjectsSection';
+import { ContactSection } from './components/ContactSection';
+
+export function App() {
+  return (
+    <LocaleProvider>
+      <div className="min-h-screen bg-graph-paper text-[#10203A] dark:text-[#F1F5F9] transition-colors duration-200">
+        <Navbar />
+        <SideRail />
+        <main>
+          <HeroSection />
+          <AboutSection />
+          <ExperienceSection />
+          <CertificationSection />
+          <SkillsSection />
+          <ProjectsSection />
+          <ContactSection />
+        </main>
+      </div>
+    </LocaleProvider>
+  );
+}
+
+export default App;
