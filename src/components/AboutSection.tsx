@@ -36,19 +36,25 @@ export const AboutSection: React.FC = () => {
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start"
         >
-          {/* Left: Clean Editorial Portrait */}
+          {/* Left: Clean Transparent Cutout Portrait */}
           <div className="lg:col-span-4 space-y-4">
-            <div
-              onClick={() => setLightboxSrc('/images/portrait-about.jpg')}
-              className="group relative max-w-[210px] sm:max-w-[250px] lg:max-w-[280px] mx-auto lg:mx-0 aspect-[4/5] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] overflow-hidden shadow-[0_12px_32px_rgba(16,32,58,0.06)] cursor-pointer"
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              onClick={() => setLightboxSrc('/images/portrait-about.png')}
+              className="group relative max-w-[210px] sm:max-w-[250px] lg:max-w-[280px] mx-auto lg:mx-0 aspect-[4/5] overflow-visible cursor-pointer"
             >
-              <img
-                src="/images/portrait-about.jpg"
+              <motion.img
+                src="/images/portrait-about.png"
                 alt="Ashika Nur Shafana"
                 loading="lazy"
-                className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                animate={{ y: [0, -4, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+                className="w-full h-full object-contain object-bottom drop-shadow-[0_14px_24px_rgba(16,32,58,0.14)] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
-            </div>
+            </motion.div>
 
             {/* Education Badge under Portrait */}
             <div className="rounded-xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] p-4 flex items-center gap-3.5">

@@ -1,5 +1,5 @@
+import { MotionConfig } from 'framer-motion';
 import { LocaleProvider } from './context/LocaleContext';
-import { CustomCursor } from './components/CustomCursor';
 import { AmbientGlowLayer } from './components/AmbientGlowLayer';
 import { Navbar } from './components/Navbar';
 import { SideRail } from './components/SideRail';
@@ -13,11 +13,11 @@ import { ContactSection } from './components/ContactSection';
 
 export function App() {
   return (
-    <LocaleProvider>
-      <div className="relative min-h-screen bg-graph-paper text-[#10203A] dark:text-[#F1F5F9] transition-colors duration-200">
-        <AmbientGlowLayer />
-        <CustomCursor />
-        <Navbar />
+    <MotionConfig reducedMotion="user">
+      <LocaleProvider>
+        <div className="relative min-h-screen bg-graph-paper text-[#10203A] dark:text-[#F1F5F9] transition-colors duration-200">
+          <AmbientGlowLayer />
+          <Navbar />
         <SideRail />
         <main>
           <HeroSection />
