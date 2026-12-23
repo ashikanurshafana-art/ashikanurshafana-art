@@ -56,22 +56,26 @@ function useCardFrontTexture() {
     const ctx = canvas.getContext('2d')!;
 
     const drawCard = (img?: HTMLImageElement) => {
-      // White background
+      // Crisp White background
       ctx.fillStyle = '#FFFFFF';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-      // Subtle border
+      // Top Soft Blue Accent Strip
+      ctx.fillStyle = '#3B82F6';
+      ctx.fillRect(0, 0, canvas.width, 14);
+
+      // Clean outer border
       ctx.strokeStyle = '#DCE6F5';
-      ctx.lineWidth = 6;
-      ctx.strokeRect(12, 12, canvas.width - 24, canvas.height - 24);
+      ctx.lineWidth = 4;
+      ctx.strokeRect(2, 2, canvas.width - 4, canvas.height - 4);
 
       // Top header
       ctx.fillStyle = '#3B82F6';
       ctx.font = 'bold 22px "IBM Plex Mono", monospace';
       ctx.fillText('ID CARD · 001', 44, 68);
 
-      ctx.fillStyle = '#64748B';
-      ctx.font = '20px "IBM Plex Mono", monospace';
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 20px "IBM Plex Mono", monospace';
       ctx.textAlign = 'right';
       ctx.fillText('2026', canvas.width - 44, 68);
       ctx.textAlign = 'left';
@@ -84,7 +88,7 @@ function useCardFrontTexture() {
       const px = 44;
       const py = 114;
       const pw = canvas.width - 88;
-      const ph = 560;
+      const ph = 556;
       ctx.fillStyle = '#F4F7FB';
       ctx.fillRect(px, py, pw, ph);
 
@@ -97,21 +101,23 @@ function useCardFrontTexture() {
         ctx.drawImage(img, sx, sy, sw, sh, px, py, pw, ph);
       }
 
-      // Bottom identity
-      ctx.fillStyle = '#E5ECF6';
-      ctx.fillRect(44, 700, canvas.width - 88, 2);
+      // Portrait frame border
+      ctx.strokeStyle = '#DCE6F5';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(px, py, pw, ph);
 
+      // Bottom identity
       ctx.fillStyle = '#10203A';
       ctx.font = 'bold 38px "Space Grotesk", sans-serif';
-      ctx.fillText('Ashika Nur Shafana', 44, 756);
+      ctx.fillText('Ashika Nur Shafana', 44, 738);
 
       ctx.fillStyle = '#3B82F6';
       ctx.font = '600 22px "Inter", sans-serif';
-      ctx.fillText('Software Engineer · Information Systems', 44, 798);
+      ctx.fillText('Software Engineer · Information Systems', 44, 780);
 
-      ctx.fillStyle = '#64748B';
-      ctx.font = '18px "IBM Plex Mono", monospace';
-      ctx.fillText('UNIVERSITAS PAMULANG', 44, 842);
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 18px "IBM Plex Mono", monospace';
+      ctx.fillText('UNIVERSITAS PAMULANG', 44, 834);
     };
 
     drawCard();
@@ -137,75 +143,55 @@ function useCardBackTexture() {
     canvas.height = 900;
     const ctx = canvas.getContext('2d')!;
 
-    // Soft Ice Blue background
-    ctx.fillStyle = '#F4F7FB';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    const drawBack = (qrImg?: HTMLImageElement) => {
+      // Clean White & Soft Blue background
+      ctx.fillStyle = '#F4F7FB';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    ctx.strokeStyle = '#DCE6F5';
-    ctx.lineWidth = 6;
-    ctx.strokeRect(12, 12, canvas.width - 24, canvas.height - 24);
+      // Top Soft Blue Accent Strip
+      ctx.fillStyle = '#3B82F6';
+      ctx.fillRect(0, 0, canvas.width, 14);
 
-    // Header
-    ctx.fillStyle = '#3B82F6';
-    ctx.font = 'bold 22px "IBM Plex Mono", monospace';
-    ctx.fillText('PROFILE SUMMARY', 44, 68);
-
-    ctx.fillStyle = '#64748B';
-    ctx.font = '20px "IBM Plex Mono", monospace';
-    ctx.textAlign = 'right';
-    ctx.fillText('ANS-001', canvas.width - 44, 68);
-    ctx.textAlign = 'left';
-
-    ctx.fillStyle = '#DCE6F5';
-    ctx.fillRect(44, 90, canvas.width - 88, 2);
-
-    // Bio
-    ctx.fillStyle = '#10203A';
-    ctx.font = 'bold 30px "Space Grotesk", sans-serif';
-    ctx.fillText('Ashika Nur Shafana', 44, 155);
-
-    ctx.fillStyle = '#475569';
-    ctx.font = '22px "Inter", sans-serif';
-    const lines = [
-      'Mahasiswa aktif S1 Sistem Informasi',
-      'di Universitas Pamulang. Fokus pada',
-      'pengelolaan data, administrasi digital,',
-      'jaringan komputer, & pengembangan web.',
-    ];
-    lines.forEach((line, i) => {
-      ctx.fillText(line, 44, 210 + i * 34);
-    });
-
-    // Core Skills
-    ctx.fillStyle = '#3B82F6';
-    ctx.font = 'bold 20px "IBM Plex Mono", monospace';
-    ctx.fillText('CORE CAPABILITIES', 44, 400);
-
-    const tags = ['PHP & Laravel', 'Python & Java', 'Data Management', 'Cisco Networking'];
-    tags.forEach((tag, i) => {
-      const y = 435 + i * 56;
-      ctx.fillStyle = '#FFFFFF';
-      ctx.fillRect(44, y, canvas.width - 88, 44);
       ctx.strokeStyle = '#DCE6F5';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(44, y, canvas.width - 88, 44);
+      ctx.lineWidth = 4;
+      ctx.strokeRect(2, 2, canvas.width - 4, canvas.height - 4);
 
-      ctx.fillStyle = '#10203A';
-      ctx.font = '600 20px "Inter", sans-serif';
-      ctx.fillText(`•  ${tag}`, 64, y + 29);
-    });
+      // Centered White QR Frame
+      const boxSize = 380;
+      const bx = (canvas.width - boxSize) / 2;
+      const by = (canvas.height - boxSize) / 2 - 20;
 
-    // Footer
-    ctx.fillStyle = '#DCE6F5';
-    ctx.fillRect(44, 790, canvas.width - 88, 2);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(bx, by, boxSize, boxSize);
+      ctx.strokeStyle = '#DCE6F5';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(bx, by, boxSize, boxSize);
 
-    ctx.fillStyle = '#3B82F6';
-    ctx.font = 'bold 22px "IBM Plex Mono", monospace';
-    ctx.fillText('SOFTWARE ENGINEER', 44, 840);
+      if (qrImg) {
+        const pad = 28;
+        ctx.drawImage(qrImg, bx + pad, by + pad, boxSize - pad * 2, boxSize - pad * 2);
+      }
 
+      // Minimal LinkedIn label below QR
+      ctx.fillStyle = '#3B82F6';
+      ctx.font = 'bold 22px "IBM Plex Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText('LINKEDIN', canvas.width / 2, by + boxSize + 56);
+      ctx.textAlign = 'left';
+    };
+
+    drawBack();
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.SRGBColorSpace;
     tex.anisotropy = 16;
+
+    const qrImg = new Image();
+    qrImg.src = '/images/linkedin-qr.png';
+    qrImg.onload = () => {
+      drawBack(qrImg);
+      tex.needsUpdate = true;
+    };
+
     return tex;
   }, []);
 }
