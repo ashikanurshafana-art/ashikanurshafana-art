@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-4 space-y-4">
             <div
               onClick={() => setLightboxSrc('/images/portrait-about.jpg')}
-              className="group relative aspect-[4/5] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] overflow-hidden shadow-[0_12px_32px_rgba(16,32,58,0.06)] cursor-pointer"
+              className="group relative max-w-[210px] sm:max-w-[250px] lg:max-w-[280px] mx-auto lg:mx-0 aspect-[4/5] rounded-2xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] overflow-hidden shadow-[0_12px_32px_rgba(16,32,58,0.06)] cursor-pointer"
             >
               <img
                 src="/images/portrait-about.jpg"
