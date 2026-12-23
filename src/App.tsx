@@ -28,8 +28,9 @@ export function App() {
           <ProjectsSection />
           <ContactSection />
         </main>
-      </div>
-    </LocaleProvider>
+        </div>
+      </LocaleProvider>
+    </MotionConfig>
   );
 }
 
