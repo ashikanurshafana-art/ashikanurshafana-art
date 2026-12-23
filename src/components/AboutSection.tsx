@@ -52,6 +52,10 @@ export const AboutSection: React.FC = () => {
                 loading="lazy"
                 animate={{ y: [0, -4, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+                style={{
+                  maskImage: 'linear-gradient(to bottom, black 78%, transparent 100%)',
+                  WebkitMaskImage: 'linear-gradient(to bottom, black 78%, transparent 100%)',
+                }}
                 className="w-full h-full object-contain object-bottom drop-shadow-[0_14px_24px_rgba(16,32,58,0.14)] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
             </motion.div>
