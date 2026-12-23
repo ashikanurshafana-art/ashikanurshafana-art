@@ -167,11 +167,19 @@ export const Navbar: React.FC = () => {
               <a
                 key={item.href}
                 href={item.href}
-                onClick={() => {
+                onClick={(e) => {
+                  e.preventDefault();
                   setActiveHref(item.href);
                   setMobileOpen(false);
+                  const targetId = item.href.replace('#', '');
+                  const el = document.getElementById(targetId);
+                  if (el) {
+                    window.setTimeout(() => {
+                      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 120);
+                  }
                 }}
-                className="block text-sm text-[#526480] dark:text-[#94A3B8] hover:text-[#3B82F6] py-1.5"
+                className="block text-sm text-[#526480] dark:text-[#94A3B8] hover:text-[#3B82F6] py-2 active:text-[#3B82F6]"
               >
                 {item.label}
               </a>

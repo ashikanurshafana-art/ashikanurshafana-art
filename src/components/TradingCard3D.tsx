@@ -212,10 +212,11 @@ function useCardBackTexture() {
 
 export const TradingCard3D: React.FC = () => {
   return (
-    <div className="relative w-full h-[520px] sm:h-[580px] select-none">
+    <div className="relative w-full h-[520px] sm:h-[580px] select-none touch-none">
       <Canvas
         camera={{ position: [0, 0, 10.2], fov: 22 }}
-        gl={{ alpha: true, antialias: true }}
+        gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
+        dpr={[1, 2]}
       >
         <ambientLight intensity={Math.PI} />
         <Physics interpolate gravity={[0, -40, 0]} timeStep={1 / 60}>
@@ -357,10 +358,10 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
       band.current.geometry.setPoints(curve.getPoints(32));
       ang.copy(card.current.angvel());
       rot.copy(card.current.rotation());
-      // Gentle continuous spin + natural physics damping
+      // Smooth continuous 360-degree spin
       card.current.setAngvel({
         x: ang.x,
-        y: ang.y - rot.y * 0.15 + 0.35 * delta * 60 * 0.02,
+        y: 1.15,
         z: ang.z,
       });
     }
