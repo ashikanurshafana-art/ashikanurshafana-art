@@ -69,15 +69,15 @@ function useCardFrontTexture() {
       ctx.lineWidth = 4;
       ctx.strokeRect(2, 2, canvas.width - 4, canvas.height - 4);
 
-      // Top header
+      // Top header with </> mark (no ID CARD · 001 / 2026)
       ctx.fillStyle = '#3B82F6';
       ctx.font = 'bold 22px "IBM Plex Mono", monospace';
-      ctx.fillText('ID CARD · 001', 44, 68);
+      ctx.fillText('</>', 44, 68);
 
-      ctx.fillStyle = '#475569';
-      ctx.font = '600 20px "IBM Plex Mono", monospace';
+      ctx.fillStyle = '#64748B';
+      ctx.font = '600 16px "IBM Plex Mono", monospace';
       ctx.textAlign = 'right';
-      ctx.fillText('2026', canvas.width - 44, 68);
+      ctx.fillText('PORTFOLIO', canvas.width - 44, 68);
       ctx.textAlign = 'left';
 
       // Divider
@@ -148,6 +148,22 @@ function useCardBackTexture() {
       ctx.fillStyle = '#F4F7FB';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
+      // Subtle architectural grid lines
+      ctx.strokeStyle = 'rgba(59, 130, 246, 0.08)';
+      ctx.lineWidth = 1;
+      for (let x = 40; x < canvas.width; x += 40) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, canvas.height);
+        ctx.stroke();
+      }
+      for (let y = 40; y < canvas.height; y += 40) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(canvas.width, y);
+        ctx.stroke();
+      }
+
       // Top Soft Blue Accent Strip
       ctx.fillStyle = '#3B82F6';
       ctx.fillRect(0, 0, canvas.width, 14);
@@ -156,10 +172,20 @@ function useCardBackTexture() {
       ctx.lineWidth = 4;
       ctx.strokeRect(2, 2, canvas.width - 4, canvas.height - 4);
 
-      // Centered White QR Frame
-      const boxSize = 380;
+      // Top </> Engineering Header
+      ctx.fillStyle = '#3B82F6';
+      ctx.font = 'bold 28px "IBM Plex Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText('</>', canvas.width / 2, 118);
+
+      ctx.fillStyle = '#10203A';
+      ctx.font = '600 18px "IBM Plex Mono", monospace';
+      ctx.fillText('SCAN TO CONNECT', canvas.width / 2, 160);
+
+      // Centered White QR Frame with corner accents
+      const boxSize = 360;
       const bx = (canvas.width - boxSize) / 2;
-      const by = (canvas.height - boxSize) / 2 - 20;
+      const by = 215;
 
       ctx.fillStyle = '#FFFFFF';
       ctx.fillRect(bx, by, boxSize, boxSize);
@@ -167,16 +193,48 @@ function useCardBackTexture() {
       ctx.lineWidth = 3;
       ctx.strokeRect(bx, by, boxSize, boxSize);
 
+      // Blue corner brackets around QR
+      ctx.strokeStyle = '#3B82F6';
+      ctx.lineWidth = 5;
+      const cLen = 26;
+      // Top-left
+      ctx.beginPath();
+      ctx.moveTo(bx, by + cLen);
+      ctx.lineTo(bx, by);
+      ctx.lineTo(bx + cLen, by);
+      ctx.stroke();
+      // Top-right
+      ctx.beginPath();
+      ctx.moveTo(bx + boxSize - cLen, by);
+      ctx.lineTo(bx + boxSize, by);
+      ctx.lineTo(bx + boxSize, by + cLen);
+      ctx.stroke();
+      // Bottom-left
+      ctx.beginPath();
+      ctx.moveTo(bx, by + boxSize - cLen);
+      ctx.lineTo(bx, by + boxSize);
+      ctx.lineTo(bx + cLen, by + boxSize);
+      ctx.stroke();
+      // Bottom-right
+      ctx.beginPath();
+      ctx.moveTo(bx + boxSize - cLen, by + boxSize);
+      ctx.lineTo(bx + boxSize, by + boxSize);
+      ctx.lineTo(bx + boxSize, by + boxSize - cLen);
+      ctx.stroke();
+
       if (qrImg) {
-        const pad = 28;
+        const pad = 26;
         ctx.drawImage(qrImg, bx + pad, by + pad, boxSize - pad * 2, boxSize - pad * 2);
       }
 
-      // Minimal LinkedIn label below QR
+      // LinkedIn label & </> footer
       ctx.fillStyle = '#3B82F6';
       ctx.font = 'bold 22px "IBM Plex Mono", monospace';
-      ctx.textAlign = 'center';
-      ctx.fillText('LINKEDIN', canvas.width / 2, by + boxSize + 56);
+      ctx.fillText('LINKEDIN', canvas.width / 2, by + boxSize + 58);
+
+      ctx.fillStyle = '#64748B';
+      ctx.font = '500 16px "IBM Plex Mono", monospace';
+      ctx.fillText('ASHIKA NUR SHAFANA', canvas.width / 2, by + boxSize + 94);
       ctx.textAlign = 'left';
     };
 
