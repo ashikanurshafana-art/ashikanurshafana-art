@@ -49,6 +49,8 @@ interface GuestbookComment {
 }
 
 const STORAGE_KEY = 'ashika_portfolio_comments_v1';
+const SUPABASE_URL = 'https://vacgsrpkjhrwzhgpdqaw.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_GAv-c5E45qz9swW0hgfRJQ_bmuz3HPW';
 
 export const ContactSection: React.FC = () => {
   const { lang } = useLocale();
@@ -74,6 +76,42 @@ export const ContactSection: React.FC = () => {
   const [guestPhoto, setGuestPhoto] = useState<string | undefined>(undefined);
   const [guestError, setGuestError] = useState('');
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const fetchComments = async () => {
+      try {
+        const res = await fetch(
+          `${SUPABASE_URL}/rest/v1/comments?select=id,name,message,photo,created_at&order=created_at.desc`,
+          {
+            headers: {
+              apikey: SUPABASE_KEY,
+              Authorization: `Bearer ${SUPABASE_KEY}`,
+            },
+          }
+        );
+        if (res.ok) {
+          const rows = await res.json();
+          if (Array.isArray(rows)) {
+            setComments(
+              rows.map((r: any) => ({
+                id: String(r.id),
+                name: r.name,
+                message: r.message,
+                photo: r.photo || undefined,
+                createdAt: new Date(r.created_at).toLocaleDateString(
+                  lang === 'id' ? 'id-ID' : 'en-US',
+                  { day: 'numeric', month: 'short', year: 'numeric' }
+                ),
+              }))
+            );
+          }
+        }
+      } catch {
+        // Fallback to localStorage if offline
+      }
+    };
+    fetchComments();
+  }, [lang]);
 
   useEffect(() => {
     try {
@@ -124,7 +162,7 @@ export const ContactSection: React.FC = () => {
     reader.readAsDataURL(file);
   };
 
-  const handleCommentSubmit = (e: React.FormEvent) => {
+  const handleCommentSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!guestName.trim() || !guestMsg.trim()) {
       setGuestError(
@@ -133,18 +171,56 @@ export const ContactSection: React.FC = () => {
       return;
     }
     setGuestError('');
-    const newComment: GuestbookComment = {
-      id: `${Date.now()}`,
+
+    const payload = {
       name: guestName.trim(),
       message: guestMsg.trim(),
-      photo: guestPhoto,
-      createdAt: new Date().toLocaleDateString(lang === 'id' ? 'id-ID' : 'en-US', {
-        day: 'numeric',
-        month: 'short',
-        year: 'numeric',
-      }),
+      photo: guestPhoto || null,
     };
-    setComments((prev) => [newComment, ...prev]);
+
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/comments`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`,
+          Prefer: 'return=representation',
+        },
+        body: JSON.stringify(payload),
+      });
+
+      if (res.ok) {
+        const [saved] = await res.json();
+        const newComment: GuestbookComment = {
+          id: String(saved.id),
+          name: saved.name,
+          message: saved.message,
+          photo: saved.photo || undefined,
+          createdAt: new Date(saved.created_at).toLocaleDateString(
+            lang === 'id' ? 'id-ID' : 'en-US',
+            { day: 'numeric', month: 'short', year: 'numeric' }
+          ),
+        };
+        setComments((prev) => [newComment, ...prev]);
+      } else {
+        throw new Error('Failed to save');
+      }
+    } catch {
+      const fallbackComment: GuestbookComment = {
+        id: `${Date.now()}`,
+        name: payload.name,
+        message: payload.message,
+        photo: payload.photo || undefined,
+        createdAt: new Date().toLocaleDateString(lang === 'id' ? 'id-ID' : 'en-US', {
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric',
+        }),
+      };
+      setComments((prev) => [fallbackComment, ...prev]);
+    }
+
     setGuestName('');
     setGuestMsg('');
     setGuestPhoto(undefined);
