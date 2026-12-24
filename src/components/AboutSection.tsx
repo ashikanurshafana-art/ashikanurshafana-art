@@ -11,6 +11,7 @@ const TOOL_LOGOS: { name: string; src: string }[] = [
   { name: 'Visual Studio Code', src: '/images/tools/vscode.jpg' },
   { name: 'Antigravity', src: '/images/tools/antigravity.png' },
   { name: 'Cisco Packet Tracer', src: '/images/tools/cisco.png' },
+  { name: 'Adobe Illustrator', src: '/images/tools/illustrator.jpg' },
 ];
 
 export const AboutSection: React.FC = () => {
@@ -137,16 +138,21 @@ export const AboutSection: React.FC = () => {
                 <p className="font-display text-sm font-semibold text-[#10203A] dark:text-[#F1F5F9]">
                   Tools
                 </p>
-                <div className="grid grid-cols-3 sm:grid-cols-6 gap-2.5 p-2 rounded-xl bg-[#F4F7FB] dark:bg-[#0B1120] border border-[#E5ECF6] dark:border-[#1E293B]">
+                <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 p-2.5 rounded-xl bg-[#F4F7FB] dark:bg-[#0B1120] border border-[#E5ECF6] dark:border-[#1E293B]">
                   {TOOL_LOGOS.map((tool, idx) => (
                     <motion.div
                       key={tool.name}
-                      title={tool.name}
                       aria-label={tool.name}
-                      whileHover={{ y: -6, rotate: idx % 2 === 0 ? -4 : 4, scale: 1.06 }}
-                      whileTap={{ scale: 0.94 }}
-                      transition={{ type: 'spring', stiffness: 360, damping: 20 }}
-                      className="aspect-square rounded-xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] p-2 flex items-center justify-center shadow-sm hover:border-[#3B82F6] hover:shadow-md cursor-pointer"
+                      animate={{ y: [0, -3, 0] }}
+                      transition={{
+                        duration: 2.8,
+                        repeat: Infinity,
+                        ease: 'easeInOut',
+                        delay: idx * 0.22,
+                      }}
+                      whileHover={{ y: -6, scale: 1.08 }}
+                      whileTap={{ scale: 0.92 }}
+                      className="aspect-square rounded-xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] p-1.5 flex items-center justify-center shadow-sm hover:border-[#3B82F6] hover:shadow-md cursor-pointer"
                     >
                       <img
                         src={tool.src}
