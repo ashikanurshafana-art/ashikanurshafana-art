@@ -139,19 +139,14 @@ export const AboutSection: React.FC = () => {
                   Tools
                 </p>
                 <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 p-2.5 rounded-xl bg-[#F4F7FB] dark:bg-[#0B1120] border border-[#E5ECF6] dark:border-[#1E293B]">
-                  {TOOL_LOGOS.map((tool, idx) => (
+                  {TOOL_LOGOS.map((tool) => (
                     <motion.div
                       key={tool.name}
+                      title={tool.name}
                       aria-label={tool.name}
-                      animate={{ y: [0, -3, 0] }}
-                      transition={{
-                        duration: 2.8,
-                        repeat: Infinity,
-                        ease: 'easeInOut',
-                        delay: idx * 0.22,
-                      }}
-                      whileHover={{ y: -6, scale: 1.08 }}
-                      whileTap={{ scale: 0.92 }}
+                      whileHover={{ y: -4, scale: 1.06 }}
+                      whileTap={{ scale: 0.94 }}
+                      transition={{ type: 'spring', stiffness: 380, damping: 22 }}
                       className="aspect-square rounded-xl border border-[#DCE6F5] dark:border-[#1E293B] bg-[#FFFFFF] dark:bg-[#111827] p-1.5 flex items-center justify-center shadow-sm hover:border-[#3B82F6] hover:shadow-md cursor-pointer"
                     >
                       <img

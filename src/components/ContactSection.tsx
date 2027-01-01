@@ -230,7 +230,6 @@ export const ContactSection: React.FC = () => {
   return (
     <section id="connect" className="relative z-10 py-24 sm:py-32">
       <div className="max-w-6xl mx-auto px-6 space-y-24">
-        {/* ==================== 1. EDITORIAL CONTACT EXPERIENCE ==================== */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -347,7 +346,6 @@ export const ContactSection: React.FC = () => {
           </form>
         </motion.div>
 
-        {/* ==================== 2. GUESTBOOK / TULIS KOMENTAR ==================== */}
         <div className="pt-16 border-t border-[#E5ECF6] dark:border-[#1E293B] grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left: Compact Guestbook Form */}
           <form
