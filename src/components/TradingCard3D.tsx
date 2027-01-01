@@ -395,7 +395,8 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
           delta * (minSpeed + clampedDistance * (maxSpeed - minSpeed))
         );
       });
-      curve.points[0].copy(j3.current.translation());
+      const j3Pos = j3.current.translation();
+      curve.points[0].set(j3Pos.x, j3Pos.y + 0.16, j3Pos.z);
       curve.points[1].copy(j2.current.lerped);
       curve.points[2].copy(j1.current.lerped);
       curve.points[3].copy(fixed.current.translation());
@@ -452,7 +453,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
             }}
           >
             {/* Front & Back Custom Card Planes */}
-            <mesh position={[0, 0.45, 0.015]}>
+            <mesh position={[0, 0.47, 0.015]}>
               <planeGeometry args={[0.72, 1.01]} />
               <meshPhysicalMaterial
                 map={frontTexture}
@@ -462,7 +463,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
                 metalness={0.1}
               />
             </mesh>
-            <mesh position={[0, 0.45, -0.015]} rotation={[0, Math.PI, 0]}>
+            <mesh position={[0, 0.47, -0.015]} rotation={[0, Math.PI, 0]}>
               <planeGeometry args={[0.72, 1.01]} />
               <meshPhysicalMaterial
                 map={backTexture}
@@ -473,13 +474,15 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
               />
             </mesh>
 
-            {/* Metal Clip & Clamp from 3D_CARD */}
-            <mesh
-              geometry={nodes.clip.geometry}
-              material={materials.metal}
-              material-roughness={0.3}
-            />
-            <mesh geometry={nodes.clamp.geometry} material={materials.metal} />
+            {/* Metal Clip & Clamp aligned cleanly at top edge */}
+            <group scale={0.88} position={[0, 0.06, 0]}>
+              <mesh geometry={nodes.clip.geometry}>
+                <meshStandardMaterial color="#475569" metalness={0.85} roughness={0.25} />
+              </mesh>
+              <mesh geometry={nodes.clamp.geometry}>
+                <meshStandardMaterial color="#475569" metalness={0.85} roughness={0.25} />
+              </mesh>
+            </group>
           </group>
         </RigidBody>
       </group>
