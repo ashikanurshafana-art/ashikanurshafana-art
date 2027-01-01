@@ -322,7 +322,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
     linearDamping: 4,
   };
 
-  const { nodes, materials } = useGLTF(GLTF_PATH) as any;
+  const { nodes } = useGLTF(GLTF_PATH) as any;
   const strapTexture = useLanyardTexture();
   const frontTexture = useCardFrontTexture();
   const backTexture = useCardBackTexture();
