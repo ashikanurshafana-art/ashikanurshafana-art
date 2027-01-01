@@ -452,7 +452,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
             }}
           >
             {/* Front & Back Custom Card Planes */}
-            <mesh position={[0, 0.52, 0.015]}>
+            <mesh position={[0, 0.45, 0.015]}>
               <planeGeometry args={[0.72, 1.01]} />
               <meshPhysicalMaterial
                 map={frontTexture}
@@ -462,7 +462,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
                 metalness={0.1}
               />
             </mesh>
-            <mesh position={[0, 0.52, -0.015]} rotation={[0, Math.PI, 0]}>
+            <mesh position={[0, 0.45, -0.015]} rotation={[0, Math.PI, 0]}>
               <planeGeometry args={[0.72, 1.01]} />
               <meshPhysicalMaterial
                 map={backTexture}
@@ -489,12 +489,12 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
         {/* @ts-ignore */}
         <meshLineMaterial
           color="white"
-          depthTest={false}
+          depthTest={true}
           resolution={[width, height]}
           useMap
           map={strapTexture}
           repeat={[-4, 1]}
-          lineWidth={1}
+          lineWidth={0.85}
         />
       </mesh>
     </>
